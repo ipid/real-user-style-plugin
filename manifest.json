@@ -1,26 +1,20 @@
 {
   "manifest_version": 3,
-  "name": "__MSG_extensionName__",
+  "name": "Real User Style",
   "version": "0.0.1",
-  "description": "__MSG_extensionDescription__",
-  "default_locale": "zh_CN",
+  "description": "一个基于 Vue 3 的 Chrome 扩展演示",
   "action": {
     "default_popup": "popup.html",
     "default_icon": {
-      "16": "favicon.png",
-      "48": "favicon.png",
-      "128": "favicon.png"
+      "16": "favicon.jpg",
+      "48": "favicon.jpg",
+      "128": "favicon.jpg"
     }
   },
   "icons": {
-    "16": "favicon.png",
-    "48": "favicon.png",
-    "128": "favicon.png"
+    "16": "favicon.jpg",
+    "48": "favicon.jpg",
+    "128": "favicon.jpg"
   },
-  "background": {
-    "service_worker": "src/background.ts",
-    "type": "module"
-  },
-  "permissions": ["tabs", "storage", "scripting", "webNavigation"],
-  "host_permissions": ["<all_urls>", "file:///*"]
+  "permissions": ["tabs", "storage"]
 }
