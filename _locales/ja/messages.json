@@ -1,0 +1,8 @@
+{
+  "extensionName": {
+    "message": "Real User Origin Style ーユーザーオリジンのCSSを注入ー"
+  },
+  "extensionDescription": {
+    "message": "本物の「ユーザーオリジン」の CSS スタイルシートを注入します。Web 開発における CSS の「オリジン」概念の学習に役立ちます。"
+  }
+}

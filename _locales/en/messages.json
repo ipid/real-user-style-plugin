@@ -1,0 +1,8 @@
+{
+  "extensionName": {
+    "message": "Real User Origin Style"
+  },
+  "extensionDescription": {
+    "message": "Inject real 'user' origin CSS stylesheets. Help you learn the CSS 'origin' concept in web development."
+  }
+}

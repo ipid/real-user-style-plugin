@@ -1,0 +1,8 @@
+{
+  "extensionName": {
+    "message": "Real User Origin Style"
+  },
+  "extensionDescription": {
+    "message": "注入真正的「用戶來源」的 CSS 樣式表。幫助你學習前端開發中 CSS 的「來源」概念。"
+  }
+}
